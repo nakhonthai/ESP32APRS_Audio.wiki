@@ -5,8 +5,8 @@ How to add external GPS Connection
 4. RESET by hardware or off/on power plug
 5. Recheck config and monitor GPS dashboard.
 
-![Hoto GNSS Connection](https://github.com/nakhonthai/ESP32IGate/blob/master/image/ESP32IGate_gnss_connection.png?raw=true)
-
+![GPS_ESP32DR_Simple](https://github.com/nakhonthai/ESP32IGate/blob/master/image/ESP32IGate_gnss_connection.png?raw=true)
+![GPS_ESP32DR_SA868](https://github.com/nakhonthai/ESP32IGate/assets/16043758/9bf6c198-2b17-4c67-8e0f-ebea0b0a1c78)
 
 You can see monitor GNSS by Clik [View] on the GNSS Info at dashboard.
 ![GNSS_View](https://github.com/nakhonthai/ESP32IGate/blob/master/image/ESP32IGate_GNSS.jpg?raw=true)
